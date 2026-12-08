@@ -1,24 +1,20 @@
-### About Me
+## Ankita Jha
 
-Hey there! I'm Ankita, a software developer fueled by coffee and a love for coding. I specialize in full-stack software engineering, and I'm always eager to learn and explore new technologies.
+AI Software Engineer at Mavik Capital Management in New York. I build AI pipelines and internal tools that take manual work off lending teams. MS in Computer Science from Northeastern University (2024).
 
-- 🔭 I’m currently working on a stock prediction project and portfolio application integrated with blogging.
-- 🌱 I’m currently learning ELK stack
-- 💬 Ask me about AWS, MERN, React and Python
-- 📫 How to reach me: ankitajhaswe@gmail.com
-- 😄 Pronouns: SHE/HER.
-- ⚡ Fun fact: I love exploring new coffee shops in my free time!
+### What I work on
 
-## Skills
+- **Document pipelines on AWS Bedrock.** Reading loan documents into typed, reviewable data, with every value traced to the page it came from.
+- **Claude integrations.** A Model Context Protocol server with OAuth 2.1 sign-in, an audit log and one-step revert, so staff can query and update business data in plain language.
+- **Serverless and distributed backends.** Event-driven services on Lambda, SQS and DynamoDB, including work for a fleet of 10,000+ robots at Amazon Robotics.
+- **Java microservices.** Migrated a J2EE monolith to gRPC services for Ford Motor Company while at Infosys.
 
-- **Programming Languages:** React, MUI, TypeScript, GraphQL, Styled Components, Tailwind, Firebase, Prisma, Express, NextJS and Figma.
+Most of this lives in private company repositories, so the public repos here are older projects and practice.
 
-## Connect with Me
+### Tools I use most
 
-- GitHub: https://github.com/ankita-jha
-- LinkedIn: https://www.linkedin.com/in/jha-ankita
+Python · TypeScript · Java · Go · Django · FastAPI · React · Next.js · AWS (Bedrock, Step Functions, Lambda, ECS Fargate, DynamoDB) · PostgreSQL · Docker · Terraform · GitHub Actions
 
+### Reach me
 
-## Let's Collaborate!
-
-I'm always open to collaboration and new opportunities. If you have an interesting project or idea you'd like to discuss over a cup of coffee, feel free to reach out to me. 
+[LinkedIn](https://www.linkedin.com/in/ankita-adarsh) · workwithankitajha@gmail.com
