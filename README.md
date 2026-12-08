@@ -1,6 +1,6 @@
 ## Ankita Jha
 
-AI Software Engineer at Mavik Capital Management in New York. I build AI pipelines and internal tools that take manual work off lending teams. MS in Computer Science from Northeastern University (2024).
+AI Software Engineer in New York. I build AI pipelines and internal tools that take manual work off lending teams. MS in Computer Science from Northeastern University (2024).
 
 ### What I work on
 
